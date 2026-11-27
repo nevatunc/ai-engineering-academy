@@ -64,3 +64,4 @@ See [tests.md](tests.md) for the evidence of T01-T09 (all PASS).
 - The code is split into modules by responsibility (rules, file handling, entry point), so each function has one job and is easier to test.
 - Errors are now handled with exceptions. The program prints a clear message with the CSV row number, exits with code 1, and does not generate a misleading report.
 - The status rules were simplified to PAID, OVERDUE and UNPAID according to the v0.3 specification.
+- After testing T01-T09, I improved the error handling: every error message now includes the CSV row number, empty CSV files are rejected with a clear message, and blank invoice IDs (spaces only) are not accepted.
