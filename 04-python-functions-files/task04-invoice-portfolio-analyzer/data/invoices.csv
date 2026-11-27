@@ -1,0 +1,7 @@
+invoice_id,customer,total_amount,paid_amount,days_overdue
+INV-101,Neva,12000,12000,0
+INV-102,Tunc,8000,3000,12
+INV-103,Irfan,9000,0,5
+INV-104,Arda,15000,0,0
+INV-105,Ederson,4500,4500,7
+INV-106,Mert Hakan,6800,1800,30
