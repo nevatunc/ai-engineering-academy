@@ -1,0 +1,22 @@
+INV-101 - OVERDUE - Outstanding: 8000 MKD
+INV-102 - PAID - Outstanding: 0 MKD
+INV-103 - UNPAID - Outstanding: 9000 MKD
+INV-104 - PARTIALLY_PAID - Outstanding: 10000 MKD
+INV-105 - OVERPAID - Outstanding: 0 MKD
+INV-106 - OVERDUE - Outstanding: 10000 MKD
+
+--- PORTFOLIO SUMMARY ---
+Valid invoices: 6
+Invalid invoices: 0
+PAID: 1
+UNPAID: 1
+PARTIALLY_PAID: 1
+OVERDUE: 2
+OVERPAID: 1
+Total invoiced: 61000 MKD
+Total received: 26000 MKD
+Total outstanding: 37000 MKD
+Total overpayment: 2000 MKD
+Overdue invoice IDs: ['INV-101', 'INV-106']
+Invoiced minus received: 35000 MKD
+Outstanding and overpayment are calculated separately.
