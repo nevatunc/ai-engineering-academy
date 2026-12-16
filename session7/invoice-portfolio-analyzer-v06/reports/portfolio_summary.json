@@ -1,0 +1,91 @@
+{
+  "data_quality": {
+    "raw_rows": 10,
+    "valid_records": 6,
+    "rejected_rows": 4,
+    "duplicate_ids": 1,
+    "missing_total": 1,
+    "overpaid_invoices": 1,
+    "invalid_numeric_total": 1
+  },
+  "invoice_count": 6,
+  "total_invoiced_mkd": 55300,
+  "total_paid_mkd": 21300,
+  "total_outstanding_mkd": 34000,
+  "overdue_outstanding_mkd": 19000,
+  "status_counts": {
+    "PAID": 2,
+    "OVERDUE": 3,
+    "UNPAID": 1
+  },
+  "average_outstanding_mkd": 5666.67,
+  "median_outstanding_mkd": 5000.0,
+  "overdue_invoice_ids": [
+    "INV-102",
+    "INV-103",
+    "INV-106"
+  ],
+  "top_outstanding": [
+    {
+      "invoice_id": "INV-104",
+      "outstanding_mkd": 15000
+    },
+    {
+      "invoice_id": "INV-103",
+      "outstanding_mkd": 9000
+    },
+    {
+      "invoice_id": "INV-102",
+      "outstanding_mkd": 5000
+    }
+  ],
+  "by_status": [
+    {
+      "status": "OVERDUE",
+      "invoice_count": 3,
+      "outstanding_mkd": 19000
+    },
+    {
+      "status": "UNPAID",
+      "invoice_count": 1,
+      "outstanding_mkd": 15000
+    },
+    {
+      "status": "PAID",
+      "invoice_count": 2,
+      "outstanding_mkd": 0
+    }
+  ],
+  "by_customer": [
+    {
+      "customer": "Novus",
+      "invoice_count": 1,
+      "outstanding_mkd": 15000
+    },
+    {
+      "customer": "Atlas",
+      "invoice_count": 1,
+      "outstanding_mkd": 9000
+    },
+    {
+      "customer": "Delta",
+      "invoice_count": 1,
+      "outstanding_mkd": 5000
+    },
+    {
+      "customer": "Helios",
+      "invoice_count": 1,
+      "outstanding_mkd": 5000
+    },
+    {
+      "customer": "Northwind",
+      "invoice_count": 1,
+      "outstanding_mkd": 0
+    },
+    {
+      "customer": "Orion",
+      "invoice_count": 1,
+      "outstanding_mkd": 0
+    }
+  ]
+}
