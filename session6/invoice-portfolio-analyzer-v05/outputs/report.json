@@ -1,0 +1,54 @@
+{
+  "invoice_count": 6,
+  "total_invoiced_mkd": 55300,
+  "total_paid_mkd": 26300,
+  "total_outstanding_mkd": 29000,
+  "overdue_outstanding_mkd": 14000,
+  "status_counts": {
+    "PAID": 3,
+    "OVERDUE": 2,
+    "UNPAID": 1
+  },
+  "average_outstanding_mkd": 4833.33,
+  "median_outstanding_mkd": 2500.0,
+  "overdue_invoices": [
+    {
+      "invoice_id": "INV-103",
+      "customer": "Atlas",
+      "balance_mkd": 9000,
+      "days_overdue": 5
+    },
+    {
+      "invoice_id": "INV-106",
+      "customer": "Helios",
+      "balance_mkd": 5000,
+      "days_overdue": 30
+    }
+  ],
+  "ranked_invoices": [
+    {
+      "invoice_id": "INV-104",
+      "balance_mkd": 15000
+    },
+    {
+      "invoice_id": "INV-103",
+      "balance_mkd": 9000
+    },
+    {
+      "invoice_id": "INV-106",
+      "balance_mkd": 5000
+    },
+    {
+      "invoice_id": "INV-101",
+      "balance_mkd": 0
+    },
+    {
+      "invoice_id": "INV-102",
+      "balance_mkd": 0
+    },
+    {
+      "invoice_id": "INV-105",
+      "balance_mkd": 0
+    }
+  ]
+}
